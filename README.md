@@ -22,13 +22,10 @@ $\color{#a3a3a3}{\textsf{Meaning: Don't copy my shit, thanks}}$\
 
 <p align="center"
 
-$\color{#802b25}{\textsf{Free to roleplay anytime}}$\
-$\color{#993831}{\textsf{Usually in character of whatever my skin is unless normal conversation is prompted}}$\
-$\color{#b3433b}{\textsf{C+H whenever}}$
-
-<p align="center"
-
-$\color{#993831}{\textsf{Don't be afraid to interact when I have}}$ ![](https://imgur.com/Sy3YhgS.png) $\color{#993831}{\textsf{or}}$ ![](https://imgur.com/iqeFyo1.png) $\color{#993831}{\textsf{on! 'Cause I'm.. actively looking for someone to talk to.}}$
+$\color{#802b25}{\textsf{"His father wanted him to design stories just like he did. Follow his path."}}$\
+$\color{#993831}{\textsf{"Hunt and murder human beings in the shadows."}}$\
+$\color{#b3433b}{\textsf{"And he did."}}$\
+$\color{#802b25}{\textsf{"Just not in the way his father had intended."}}$\
 
 <p align="center"
 
@@ -36,7 +33,15 @@ $\color{#993831}{\textsf{Don't be afraid to interact when I have}}$ ![](https://
 
 <p align="center"
 
-$\color{#802b25}{\textsf{IF I am AFK on Pony Town, I'm either offtab and checking in occasionally or faking being AFK and just peoplewatching.}}$
+$\color{#993831}{\textsf{Don't be afraid to interact when I have}}$ ![](https://imgur.com/Sy3YhgS.png) $\color{#993831}{\textsf{or}}$ ![](https://imgur.com/iqeFyo1.png) $\color{#993831}{\textsf{on!}}$
+
+<p align="center"
+
+☁︎
+
+<p align="center"
+
+$\color{#802b25}{\textsf{I'm friendly, I promise!}}$
 
 <p align="center"
 
@@ -48,7 +53,7 @@ $\color{#b3433b}{\textsf{I like listening in on drama... yap to me}}$
 
 <p align="center"
 
-$\color{#b3433b}{\textsf{↓ More info here ↓}}$
+$\color{#b3433b}{\textsf{↓ More info ↓}}$
   
 <p align="center"
 
