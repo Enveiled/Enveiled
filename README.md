@@ -22,10 +22,10 @@ $\color{#a3a3a3}{\textsf{Meaning: Don't copy my shit, thanks}}$\
 
 <p align="center"
 
-$\color{#802b25}{\textsf{"His father wanted him to design stories just like he did. Follow his path."}}$\
-$\color{#993831}{\textsf{"Hunt and murder human beings in the shadows."}}$\
-$\color{#b3433b}{\textsf{"And he did."}}$\
-$\color{#802b25}{\textsf{"Just not in the way his father had intended."}}$
+$\color{#802b25}{\textsf{"His father wanted him to design stories just like he did. Follow his path.}}$\
+$\color{#993831}{\textsf{Hunt and murder human beings in the shadows.}}$\
+$\color{#b3433b}{\textsf{And he did.}}$\
+$\color{#802b25}{\textsf{Just not in the way his father had intended."}}$
 
 <p align="center"
 
