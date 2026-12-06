@@ -22,6 +22,19 @@ $\color{#a3a3a3}{\textsf{Meaning: Don't copy my shit, thanks}}$\
 
 <p align="center"
 
+ooc: NO WONDER NO ONE REACTS TO MY PUPILS APPEARING?? THEY JUST DON'T WORK AT ALL\
+THANKS PONY TOWN, NOW I KNOW I LOOK CHOPPED\
+(← what I see | friend's pov →)\
+![](https://imgur.com/sLAnx2q.png)\
+FUCK\
+ok now you can keep looking at my themed page
+
+<p align="center"
+
+.
+
+<p align="center"
+
 $\color{#802b25}{\textsf{"His father wanted him to design stories just like he did. Follow his path.}}$\
 $\color{#993831}{\textsf{Hunt and murder human beings in the shadows.}}$\
 $\color{#b3433b}{\textsf{And he did.}}$\
