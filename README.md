@@ -74,7 +74,8 @@ $\color{#4a1919}{\textsf{I don't bite}}$
 [@PT-FANtastic-Hall](https://github.com/PT-FANtastic-Hall) ![](https://imgur.com/nHUtyQB.png "This account is owned by a friend!")\
 [@pt-everypony](https://github.com/pt-everypony) ![](https://imgur.com/LVYghRf.png "HURRAY!")\
 [@THE-TEMPIST](https://github.com/THE-TEMPIST) ![](https://imgur.com/zpbpXAa.png "THANK YOU!")\
-[@Ponytowns-rewards](https://github.com/Ponytowns-rewards) ![](https://imgur.com/KNF4mjH.png "I still exist!")
+[@Ponytowns-rewards](https://github.com/Ponytowns-rewards) ![](https://imgur.com/KNF4mjH.png "I still exist!")\
+[@pt-fandom](https://github.com/pt-fandom) ![](https://imgur.com/M43KmQk.png "I am still here.")
 #
 
 <p align="center"
